@@ -1,0 +1,48 @@
+{
+    "persons": [
+        {
+            "id": 1,
+            "isim": "John",
+            "sevdigirenkler": [
+                "Kırmızı",
+                "Mavi"
+            ],
+            "yas": 30,
+            "erkekmi": true,
+            "adres": [
+                {
+                    "il": "İstanbul",
+                    "ilce": "Kadıköy",
+                    "tur": "ev"
+                },
+                {
+                    "il": "Ankara",
+                    "ilce": "Çankaya",
+                    "tur": "iş"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "isim": "John",
+            "sevdigirenkler": [
+                "Kırmızı",
+                "Mavi"
+            ],
+            "yas": 30,
+            "erkekmi": true,
+            "adres": [
+                {
+                    "il": "İstanbul",
+                    "ilce": "Kadıköy",
+                    "tur": "ev"
+                },
+                {
+                    "il": "Ankara",
+                    "ilce": "Çankaya",
+                    "tur": "iş"
+                }
+            ]
+        }
+    ]
+}
